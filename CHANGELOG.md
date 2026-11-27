@@ -1,5 +1,13 @@
 # Changelog
 
+## [v1.1.1] - 2026-11-27
+
+### Giữ cấu trúc thư mục Input → Output, duyệt file số `x.x` & hỗ trợ nhiều bảng trong `.docx`
+- **Luồng Input Folder → Output Folder giữ nguyên cấu trúc thư mục:** Khi nạp một thư mục (gồm các thư mục con), kết quả `.docx` sau khi điền tuổi/sao được xuất sang thư mục tương ứng (`<output_dir>/<tên_thư_mục>/...`) cùng báo cáo `Bao_cao_ra_soat_<năm>.csv` (bổ sung cột `Thư mục`), có chống đè thư mục gốc và sắp xếp số tự nhiên (`2 < 9 < 9.1 < 9.2 < 10`). Chuyển file hợp lệ từ Tab `4. Kiểm tra & Lọc file` sang Tab `1. Xử lý Sớ` giữ nguyên cấu trúc thư mục nguồn.
+- **Duyệt và xử lý các file đánh số phụ dạng `x.x`:** Tự nhận diện mã số dạng `x.x` từ tên file và trường `Bản số:` (ví dụ `9` và `9.1`, `9.2`), cho phép các bản số phụ này cùng được nạp, tính tuổi và gán sao kể cả khi dữ liệu hoặc nội dung giống nhau, trong khi vẫn chặn bản copy trùng đúng mã số.
+- **Hỗ trợ file `.docx` có nhiều bảng thành viên:** Tự động duyệt, tính tuổi và điền sao cho toàn bộ các bảng thành viên trong cùng một file mà vẫn giữ nguyên 100% định dạng gốc.
+- **Tối ưu hiển thị Tab `1. Xử lý Sớ`:** Danh sách bên trái hiển thị rõ tên thư mục con trên dòng riêng, cân lại độ rộng các cột để cột `Họ tên` và `Ghi chú` hiển thị đầy đủ hơn.
+
 ## [v1.1.0] - 2026-11-27
 
 ### Kiểm tra trùng lặp, kiểm tra mẫu & lọc định dạng file
