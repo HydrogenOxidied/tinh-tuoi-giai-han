@@ -1,5 +1,14 @@
 # Changelog
 
+## [v1.1.0] - 2026-11-27
+
+### Kiểm tra trùng lặp, kiểm tra mẫu & lọc định dạng file
+- **Phát hiện trùng lặp 3 mức:** Phát hiện tệp trùng đường dẫn, tệp giống hệt nội dung dù khác tên/thư mục (đối chiếu SHA-256), và tệp khác nhau nhưng cùng hộ gia đình (so khớp cả trong đợt quét lẫn các hộ đang mở ở Tab xử lý).
+- **Kiểm tra cấu trúc theo file mẫu `.docx`:** Tự động đọc và đối chiếu bảng thành viên cùng các cột bắt buộc trước khi xử lý; phân loại rõ tệp hợp lệ, cảnh báo trùng hộ và tệp không đúng mẫu hoặc lỗi đọc file.
+- **Lọc định dạng & quét thư mục con:** Phân tách riêng tệp `.docx` chuẩn với tệp sai định dạng (`.doc`, `.pdf`, ảnh, v.v.) và tệp khóa tạm Word (`~$*`), hỗ trợ quét thư mục đệ quy.
+- **Tab mới `4. Kiểm tra & Lọc file`:** Hiển thị bảng tổng hợp trạng thái từng tệp, hỗ trợ lọc kết quả, chuyển nhanh các tệp hợp lệ sang Tab `1. Xử lý Sớ` và xuất báo cáo kiểm tra `.csv` (`utf-8-sig`).
+- **Tích hợp trực tiếp vào Tab `1. Xử lý Sớ`:** Tự động lọc tệp hợp lệ khi nạp file/thư mục/kéo-thả, hiển thị huy hiệu cảnh báo khi có tệp trùng hoặc sai mẫu (bấm để xem chi tiết ở Tab 4), kèm ô lọc/tìm kiếm hộ gia đình ở thanh bên trái.
+
 ## [v1.0.0] - 2026-11-27
 
 ### Phát hành lần đầu (Windows x64 Portable)
