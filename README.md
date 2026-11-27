@@ -6,10 +6,10 @@
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.1.1`)
+## Tải xuống phiên bản mới nhất (`v1.1.2`)
 
 - Tải trực tiếp tại trang phát hành: **https://github.com/HydrogenOxidied/tinh-tuoi-giai-han/releases/latest**
-- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.1-win64-portable.zip` (49.69 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
+- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.2-win64-portable.zip` (49.69 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
 
 ---
 
@@ -19,7 +19,7 @@
 | :--- | :--- |
 | **Giữ nguyên 100% định dạng Word** | Chỉ điền giá trị vào cột `TUỔI` và `SAO`, không làm lệch khung bảng, font `Times New Roman` hay cột đánh số tự động `TT`; luôn xuất ra file mới, không ghi đè file gốc. |
 | **Chu trình nửa cuối tháng 11** | Mặc định từ ngày **15/11** hằng năm (chỉnh được trong app hoặc khóa năm thủ công), tự động chuyển năm giải hạn sang năm mới (ví dụ cuối tháng 11/2026 tự động tính cho năm **2027 — Đinh Mùi**). |
-| **Tra sao Cửu Diệu & Tuổi hạn** | Phân biệt sao Nam/Nữ theo bảng chuẩn, nhận diện giới tính tự động theo quan hệ/chủ hộ và cho phép đổi nhanh bằng dropdown ngay trên bảng; tùy chọn bật/tắt tô vàng sao xấu (`La hầu`, `Thái bạch`, `Kế đô`) và đánh dấu tuổi hạn (`13, 25, 49, 53, 61, 85, 97`). |
+| **Tra sao Cửu Diệu & Tuổi hạn (`v1.1.2`)** | Phân biệt sao Nam/Nữ theo bảng chuẩn, nhận diện giới tính tự động theo quan hệ/chủ hộ và **tự động kế thừa nguyên tên phân cấp gia đình** (`C trai`/`C’trai`, `C gái`/`C’gái`, `Con trai`/`Con gái`, `Cháu trai`/`Cháu gái`...) cho các dòng để trống cột quan hệ bên dưới (hiển thị trên giao diện & báo cáo `.csv` trong khi giữ nguyên ô trống gốc trong Word); cho phép đổi nhanh giới tính bằng dropdown và tùy chọn bật/tắt tô vàng sao xấu (`La hầu`, `Thái bạch`, `Kế đô`), đánh dấu tuổi hạn (`13, 25, 49, 53, 61, 85, 97`). |
 | **Xử lý đơn lẻ & hàng loạt** | Hỗ trợ kéo-thả 1 file `.docx` hoặc cả thư mục nhiều hộ gia đình (gồm thư mục con, sắp xếp số tự nhiên, bỏ qua `~$*`); khi nạp từ thư mục, **kết quả xuất giữ nguyên cấu trúc thư mục tương ứng**, kèm cột `Thư mục` trong báo cáo `.csv` (`utf-8-sig`) và hỗ trợ đủ mọi bảng thành viên trong file `.docx` có nhiều nhánh. |
 | **Kiểm tra trùng lặp, sai mẫu & lọc định dạng (`v1.1.0` / `v1.1.1`)** | Tab **`4. Kiểm tra & Lọc file`** kiểm tra 3 mức trùng lặp (đường dẫn, SHA-256 nội dung, trùng hộ gia đình), **cho phép các file đánh số phụ dạng `x.x` (ví dụ `9` và `9.1`, `9.2`) cùng được tính tuổi & sao kể cả khi giống dữ liệu**, kiểm tra cấu trúc cột theo file mẫu `.docx`, lọc riêng tệp sai định dạng (`.doc`, `.pdf`, ...) và truyền nguyên cấu trúc thư mục khi nạp sang Tab `1. Xử lý Sớ`. |
 | **Quản lý bảng tham chiếu** | Tích hợp sẵn bảng tính tuổi 100 năm và bảng tra sao; cho phép cập nhật/xuất file `Bang tinh tuoi to_<Năm>.docx` mới giữ nguyên mẫu gốc. |
@@ -29,7 +29,7 @@
 
 ## Hướng dẫn sử dụng nhanh (3 bước)
 
-1. **Giải nén** file `TinhTuoiGiaiHan-v1.1.1-win64-portable.zip` ra thư mục bất kỳ (ví dụ `D:\TinhTuoiGiaiHan-Portable` hoặc Desktop).
+1. **Giải nén** file `TinhTuoiGiaiHan-v1.1.2-win64-portable.zip` ra thư mục bất kỳ (ví dụ `D:\TinhTuoiGiaiHan-Portable` hoặc Desktop).
 2. **Chạy ứng dụng:** Nháy đúp `TinhTuoiGiaiHan.exe`.
 3. **Nếu Windows cảnh báo file tải từ Internet hoặc thiếu thư viện C++ Runtime:**
    - Nháy đúp file **`check_and_prepare.bat`** đi kèm trong thư mục để tự động gỡ chặn (`Unblock-File`), kiểm tra/cài đặt Microsoft VC++ Redistributable (x64) nếu thiếu và kiểm tra khởi chạy `--self-test`.
@@ -41,13 +41,13 @@
 Mở PowerShell tại thư mục chứa file `.zip` đã tải và chạy:
 
 ```powershell
-Get-FileHash .\TinhTuoiGiaiHan-v1.1.1-win64-portable.zip -Algorithm SHA256
+Get-FileHash .\TinhTuoiGiaiHan-v1.1.2-win64-portable.zip -Algorithm SHA256
 ```
 
-Đối chiếu kết quả với nội dung tệp `SHA256SUMS.txt` đính kèm trong bản phát hành `v1.1.1`:
+Đối chiếu kết quả với nội dung tệp `SHA256SUMS.txt` đính kèm trong bản phát hành `v1.1.2`:
 
 ```text
-526f6f3fdfaa3bded4f8401fba58b58e6cea0c7acb9d29485f5cc04d255b9f22  TinhTuoiGiaiHan-v1.1.1-win64-portable.zip
+782ecb4e4f88c647684b44d5464b3cf13b96579e83d06bf594894f5d92dae41f  TinhTuoiGiaiHan-v1.1.2-win64-portable.zip
 ```
 
 ---

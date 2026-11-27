@@ -1,5 +1,12 @@
 # Changelog
 
+## [v1.1.2] - 2026-11-28
+
+### Kế thừa giữ nguyên phân cấp quan hệ gia đình cho các dòng để trống bên dưới
+- **Kế thừa trực tiếp tên phân cấp trong gia đình:** Khi gặp các dòng `C trai`, `C’trai`, `Con trai`, `Cháu trai`, `Chắt trai` hoặc `C gái`, `C’gái`, `Con gái`, `Cháu gái`, `Chắt gái` mà các dòng liên tiếp ngay bên dưới để trống cột quan hệ (chỉ ghi tên), ứng dụng tự động lấy nguyên tên phân cấp ở dòng trên áp dụng xuống cho tới khi gặp phân cấp mới (như `C dâu`, `Vợ`, `C rể`...).
+- **Hiển thị đầy đủ trên bảng & báo cáo `.csv`:** Cột `Quan hệ` ở Tab `1. Xử lý Sớ` và báo cáo `Bao_cao_ra_soat_<năm>.csv` hiển thị rõ đúng phân cấp kế thừa (kèm tooltip ghi chú ô gốc trong Word để trống), giúp tra đúng bảng sao Nam/Nữ; file Word `.docx` xuất ra vẫn giữ nguyên ô quan hệ trống gốc của mẫu.
+- **Nhận diện mở rộng:** Hỗ trợ thêm biến thể dấu chấm hoặc gạch ngang trong cột quan hệ (ví dụ `C.trai`, `C.gái`).
+
 ## [v1.1.1] - 2026-11-27
 
 ### Giữ cấu trúc thư mục Input → Output, duyệt file số `x.x` & hỗ trợ nhiều bảng trong `.docx`
