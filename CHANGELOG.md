@@ -1,8 +1,10 @@
 # Changelog
 
-## [v1.1.2] - 2026-11-28
+## [v1.1.2] - 2026-11-29
 
-### Chọn nhiều thư mục cùng lúc, Giao diện Tối mặc định & Kế thừa phân cấp gia đình
+### Cập nhật tự động từ GitHub, Icon mới, Chọn nhiều thư mục, Dark Mode mặc định & Kế thừa phân cấp gia đình
+- **Kiểm tra & tự động cập nhật từ GitHub Releases:** Bổ sung nút `Cập nhật` trên thanh tiêu đề cùng cơ chế tự động kiểm tra nền khi mở ứng dụng (có tùy chọn bật/tắt). Hộp thoại cập nhật hiển thị ghi chú phát hành, tiến trình tải, **đối chiếu tự động mã toàn vẹn `SHA256SUMS.txt`**, tự giải nén an toàn (chống Zip Slip) và cập nhật bản Portable trong khi **giữ nguyên hoàn toàn `config.json` và thư mục `output/`**.
+- **Biểu tượng ứng dụng mới (Nano Banana):** Tích hợp bộ icon mới cho tệp `TinhTuoiGiaiHan.exe`, cửa sổ chính và thanh taskbar Windows.
 - **Chọn nhiều thư mục cùng lúc (`Ctrl` / `Shift`):** Bổ sung hộp thoại chọn đồng thời nhiều thư mục ở cả Tab `1. Xử lý Sớ` và Tab `4. Kiểm tra & Lọc file`, mỗi thư mục được nạp giữ nguyên cấu trúc thư mục đầu ra tương ứng khi xuất hàng loạt.
 - **Mặc định Giao diện Tối (Dark Mode):** Ứng dụng mở mặc định ở Giao diện Tối dịu mắt ngay từ lần chạy đầu tiên (đồng bộ bảng màu cho cả hộp thoại chọn nhiều thư mục) và vẫn cho phép chuyển đổi linh hoạt với Giao diện Sáng.
 - **Kế thừa trực tiếp tên phân cấp trong gia đình:** Khi gặp các dòng `C trai`, `C’trai`, `Con trai`, `Cháu trai`, `Chắt trai` hoặc `C gái`, `C’gái`, `Con gái`, `Cháu gái`, `Chắt gái` mà các dòng liên tiếp ngay bên dưới để trống cột quan hệ (chỉ ghi tên), ứng dụng tự động lấy nguyên tên phân cấp ở dòng trên áp dụng xuống cho tới khi gặp phân cấp mới (như `C dâu`, `Vợ`, `C rể`...).

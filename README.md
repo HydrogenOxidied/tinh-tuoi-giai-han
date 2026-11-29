@@ -9,7 +9,7 @@
 ## Tải xuống phiên bản mới nhất (`v1.1.2`)
 
 - Tải trực tiếp tại trang phát hành: **https://github.com/HydrogenOxidied/tinh-tuoi-giai-han/releases/latest**
-- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.2-win64-portable.zip` (49.69 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
+- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.2-win64-portable.zip` (50.17 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
 
 ---
 
@@ -23,7 +23,8 @@
 | **Xử lý đơn lẻ & hàng loạt (`v1.1.1` / `v1.1.2`)** | Hỗ trợ kéo-thả 1 file `.docx`, **chọn nhiều thư mục cùng lúc** (giữ `Ctrl`/`Shift`) hoặc quét cả thư mục con (sắp xếp số tự nhiên, bỏ qua `~$*`); khi nạp từ thư mục, **kết quả xuất giữ nguyên cấu trúc từng thư mục tương ứng**, kèm cột `Thư mục` trong báo cáo `.csv` (`utf-8-sig`) và hỗ trợ đủ mọi bảng thành viên trong file `.docx` có nhiều nhánh. |
 | **Kiểm tra trùng lặp, sai mẫu & lọc định dạng (`v1.1.0` / `v1.1.1` / `v1.1.2`)** | Tab **`4. Kiểm tra & Lọc file`** kiểm tra 3 mức trùng lặp (đường dẫn, SHA-256 nội dung, trùng hộ gia đình), **hỗ trợ chọn nhiều thư mục để kiểm tra cùng lúc**, **cho phép các file đánh số phụ dạng `x.x` (ví dụ `9` và `9.1`, `9.2`) cùng được tính tuổi & sao kể cả khi giống dữ liệu**, kiểm tra cấu trúc cột theo file mẫu `.docx`, lọc riêng tệp sai định dạng (`.doc`, `.pdf`, ...) và truyền nguyên cấu trúc thư mục khi nạp sang Tab `1. Xử lý Sớ`. |
 | **Quản lý bảng tham chiếu** | Tích hợp sẵn bảng tính tuổi 100 năm và bảng tra sao; cho phép cập nhật/xuất file `Bang tinh tuoi to_<Năm>.docx` mới giữ nguyên mẫu gốc. |
-| **Giao diện Tối mặc định (Sáng / Tối)** | Khởi động mặc định ở **Giao diện Tối**, hỗ trợ chuyển nhanh qua lại với **Giao diện Sáng** (đồng bộ cả hộp thoại chọn nhiều thư mục) và tự động lưu cấu hình `config.json` ngay trong thư mục Portable. |
+| **Giao diện Tối mặc định (Sáng / Tối) & Icon mới** | Khởi động mặc định ở **Giao diện Tối**, hỗ trợ chuyển nhanh qua lại với **Giao diện Sáng** (đồng bộ cả hộp thoại chọn nhiều thư mục), bổ sung biểu tượng ứng dụng mới cho cửa sổ, thanh tác vụ Windows và tệp `.exe`, tự động lưu cấu hình `config.json` ngay trong thư mục Portable. |
+| **Kiểm tra & cập nhật tự động từ GitHub (`v1.1.2`)** | Tự kiểm tra nền khi mở app (có thể bật/tắt) hoặc bấm nút **`Cập nhật`** trên thanh tiêu đề để xem ghi chú phát hành, tải gói Portable mới, đối chiếu toàn vẹn `SHA256SUMS.txt` và tự cập nhật bản Portable mà vẫn giữ nguyên `config.json` cùng thư mục `output/`. |
 
 ---
 
@@ -47,7 +48,7 @@ Get-FileHash .\TinhTuoiGiaiHan-v1.1.2-win64-portable.zip -Algorithm SHA256
 Đối chiếu kết quả với nội dung tệp `SHA256SUMS.txt` đính kèm trong bản phát hành `v1.1.2`:
 
 ```text
-3e8ffa5bc18c3713ecd643740a215ee2979540f4de2cb2437aa6f7fb01e4f9d7  TinhTuoiGiaiHan-v1.1.2-win64-portable.zip
+708cb0d35f80a190ead71fad1fe5219c75804ce46fefc88d6e9c53dc1ed2f768  TinhTuoiGiaiHan-v1.1.2-win64-portable.zip
 ```
 
 ---
