@@ -9,7 +9,7 @@
 ## Tải xuống phiên bản mới nhất (`v1.1.3`)
 
 - Tải trực tiếp tại trang phát hành: **https://github.com/HydrogenOxidied/tinh-tuoi-giai-han/releases/latest**
-- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.3-win64-portable.zip` (50.18 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
+- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.3-win64-portable.zip` (50.17 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
 
 ---
 
@@ -19,8 +19,8 @@
 | :--- | :--- |
 | **Giữ nguyên 100% định dạng Word** | Chỉ điền giá trị vào cột `TUỔI` và `SAO`, không làm lệch khung bảng, font `Times New Roman` hay cột đánh số tự động `TT`; luôn xuất ra file mới, không ghi đè file gốc. |
 | **Chu trình nửa cuối tháng 11** | Mặc định từ ngày **15/11** hằng năm (chỉnh được trong app hoặc khóa năm thủ công), tự động chuyển năm giải hạn sang năm mới (ví dụ cuối tháng 11/2026 tự động tính cho năm **2027 — Đinh Mùi**). |
-| **Tra sao Cửu Diệu & Tuổi hạn (`v1.1.3`)** | Phân biệt sao Nam/Nữ theo bảng chuẩn; tự động mặc định **`Tín chủ`** cho dòng đầu mỗi bảng thành viên nếu ô quan hệ để trống (đồng thời dò `Vợ`/`Chồng` trong toàn bảng); nhận diện **`Dưỡng tử` / `Dưỡng nữ` / `Bác` / `Dì`** không báo cần kiểm tra; rút gọn hiển thị **`Em` → `E` (`E gái`/`E trai`), `Con` → `C` (`C gái`/`C trai`), `Cháu` → `C'` (`C'gái`/`C'trai`)**; **tự động kế thừa nguyên tên phân cấp gia đình** (`C trai`/`C’trai`, `C gái`/`C’gái`, `C dâu`/`C rể`, ...) xuống các dòng trống bên dưới; đọc cột **`Địa chỉ`** và tự phân nhóm thành viên theo từng địa chỉ (hỗ trợ nhiều khối địa chỉ trong cùng 1 file); và khi xuất `.docx` sẽ **bôi vàng cả 2 ô `TUỔI` và `SAO`** (kèm gạch chân ô `TUỔI` với các tuổi hạn `13, 25, 49, 53, 61, 85, 97`), bật mặc định ngay từ cấu hình đầu. |
-| **Xử lý đơn lẻ & hàng loạt (`v1.1.1` / `v1.1.2`)** | Hỗ trợ kéo-thả 1 file `.docx`, **chọn nhiều thư mục cùng lúc** (giữ `Ctrl`/`Shift`) hoặc quét cả thư mục con (sắp xếp số tự nhiên, bỏ qua `~$*`); khi nạp từ thư mục, **kết quả xuất giữ nguyên cấu trúc từng thư mục tương ứng**, kèm cột `Thư mục` trong báo cáo `.csv` (`utf-8-sig`) và hỗ trợ đủ mọi bảng thành viên trong file `.docx` có nhiều nhánh. |
+| **Tra sao Cửu Diệu & Tuổi hạn (`v1.1.3`)** | Phân biệt sao Nam/Nữ theo bảng chuẩn; 1–2 dòng đầu mỗi bảng thành viên để trống tự mặc định **`Tín chủ`** (không báo ghi chú cần kiểm tra, đồng thời dò `Vợ`/`Chồng` trong toàn bảng); nhận diện **`Dưỡng tử` / `Dưỡng nữ` / `Bác` / `Dì`** không báo cần kiểm tra; rút gọn hiển thị **`Em` → `E` (`E gái`/`E trai`), `Con` → `C` (`C gái`/`C trai`), `Cháu` → `C'` (`C'gái`/`C'trai`)**; **mọi ô trống ở cột `Quan hệ` tự động lấy quan hệ ở dòng ngay phía trên** (áp dụng liên tiếp qua nhiều dòng); đọc cột **`Địa chỉ`** và tự phân nhóm thành viên theo từng địa chỉ (sửa triệt để lỗi widget đè lên dòng tiêu đề địa chỉ khi chuyển file); và khi xuất `.docx` sẽ **bôi vàng cả 2 ô `TUỔI` và `SAO`** (kèm gạch chân ô `TUỔI` với các tuổi hạn `13, 25, 49, 53, 61, 85, 97`), bật mặc định ngay từ cấu hình đầu. |
+| **Xử lý đơn lẻ & hàng loạt (`v1.1.1` / `v1.1.3`)** | Hỗ trợ kéo-thả 1 file `.docx`, **chọn nhiều thư mục cùng lúc** (giữ `Ctrl`/`Shift`) hoặc quét cả thư mục con (sắp xếp số tự nhiên, bỏ qua `~$*`); **làm nổi bật rõ file đang chọn hiện thời (`▶ ` + viền nhấn trái)** trong `Danh sách`; khi nạp từ thư mục, **kết quả xuất giữ nguyên cấu trúc từng thư mục tương ứng**, kèm cột `Thư mục` và `Địa chỉ` trong báo cáo `.csv` (`utf-8-sig`) và hỗ trợ đủ mọi bảng thành viên trong file `.docx` có nhiều nhánh. |
 | **Kiểm tra trùng lặp, sai mẫu & lọc định dạng (`v1.1.0` / `v1.1.1` / `v1.1.2`)** | Tab **`4. Kiểm tra & Lọc file`** kiểm tra 3 mức trùng lặp (đường dẫn, SHA-256 nội dung, trùng hộ gia đình), **hỗ trợ chọn nhiều thư mục để kiểm tra cùng lúc**, **cho phép các file đánh số phụ dạng `x.x` (ví dụ `9` và `9.1`, `9.2`) cùng được tính tuổi & sao kể cả khi giống dữ liệu**, kiểm tra cấu trúc cột theo file mẫu `.docx`, lọc riêng tệp sai định dạng (`.doc`, `.pdf`, ...) và truyền nguyên cấu trúc thư mục khi nạp sang Tab `1. Xử lý Sớ`. |
 | **Quản lý bảng tham chiếu** | Tích hợp sẵn bảng tính tuổi 100 năm và bảng tra sao; cho phép cập nhật/xuất file `Bang tinh tuoi to_<Năm>.docx` mới giữ nguyên mẫu gốc. |
 | **Giao diện Tối mặc định (Sáng / Tối) & Icon mới** | Khởi động mặc định ở **Giao diện Tối**, hỗ trợ chuyển nhanh qua lại với **Giao diện Sáng** (đồng bộ cả hộp thoại chọn nhiều thư mục), bổ sung biểu tượng ứng dụng mới cho cửa sổ, thanh tác vụ Windows và tệp `.exe`, tự động lưu cấu hình `config.json` ngay trong thư mục Portable. |
@@ -48,7 +48,7 @@ Get-FileHash .\TinhTuoiGiaiHan-v1.1.3-win64-portable.zip -Algorithm SHA256
 Đối chiếu kết quả với nội dung tệp `SHA256SUMS.txt` đính kèm trong bản phát hành `v1.1.3`:
 
 ```text
-2dea13629b027f4dff39a8986dd9e6c073a0c13786c738e5c1677bfcd6559da7  TinhTuoiGiaiHan-v1.1.3-win64-portable.zip
+f381d90575d1a584a3b77511372e0f685d09c54688715058c3e0e4b1f9e6239c  TinhTuoiGiaiHan-v1.1.3-win64-portable.zip
 ```
 
 ---

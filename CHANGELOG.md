@@ -2,12 +2,12 @@
 
 ## [v1.1.3] - 2026-11-30
 
-### Mở rộng kế thừa `C dâu` / `C rể`, nhận diện `Dưỡng tử`/`Bác`/`Dì`, rút gọn danh xưng, cột `Địa chỉ`, mặc định `Tín chủ` & bôi vàng cả 2 ô Tuổi/Sao
-- **Đọc `Địa chỉ:` & phân nhóm theo từng địa chỉ:** Bổ sung cột `Địa chỉ` trên Tab `1. Xử lý Sớ` và báo cáo `.csv`; tự động đọc dòng `Địa chỉ:` phía trên từng bảng thành viên và chia nhóm tiêu đề hiển thị riêng theo từng địa chỉ khi file có nhiều địa chỉ (như mẫu `65.1`).
-- **Rút gọn hiển thị quan hệ (`Em` → `E`, `Con` → `C`, `Cháu` → `C'`):** Tự động chuẩn hóa hiển thị `Em` → `E gái`/`E trai`, `Em gái`/`Em trai` → `E gái`/`E trai`, `Con` → `C gái`/`C trai`, `Cháu` → `C'gái`/`C'trai` (cả khi đổi giới tính trực tiếp trên bảng; vẫn giữ nguyên ô gốc trong Word).
-- **Nhận diện `Dưỡng tử` / `Dưỡng nữ`, `Bác`, `Dì` không báo cảnh báo:** Tự động nhận diện đúng giới tính với độ tin cậy cao (`needs_review = False`), không gắn ghi chú cần kiểm tra trên bảng hay file `.csv`.
-- **Kế thừa quan hệ cho cả `C dâu` và `C rể`:** Mở rộng quy tắc lấy phân cấp từ dòng trên áp dụng xuống các dòng để trống cột quan hệ ngay bên dưới cho `C dâu`, `Con dâu`, `Cháu dâu`, `C rể`, `Con rể`, `Cháu rể` (bên cạnh `C trai`/`C’trai`, `C gái`/`C’gái`).
-- **Mặc định `'Tín chủ'` cho dòng đầu mỗi Table:** Nếu dòng đầu tiên của từng bảng thành viên để trống cột quan hệ, ứng dụng tự động hiển thị và xuất `.csv` là `Tín chủ` (giữ nguyên ô gốc trong Word), đồng thời dò `Vợ`/`Chồng` trong toàn bảng kể cả khi có `Bố`/`Mẹ` đứng xen trước.
+### Kế thừa toàn bộ ô trống cột Quan hệ từ dòng trên, cột `Địa chỉ`, sửa lỗi UI gộp dòng/chọn danh sách & bôi vàng cả 2 ô Tuổi/Sao
+- **Kế thừa quan hệ cho mọi ô trống từ dòng phía trên:** Bất kỳ ô nào bị để trống ở cột `Quan hệ` (kể cả `C trai`/`C gái`, `C dâu`/`C rể`, `E gái`/`E trai`, `C'gái`/`C'trai`, `Mẹ`, `Bác`, `Dì`, `Dưỡng tử`, `Tín chủ`...) đều tự động lấy nguyên quan hệ từ dòng ngay phía trên và suy luận giới tính tương ứng (vẫn giữ nguyên ô trống gốc trong file `.docx` khi xuất).
+- **Mặc định `'Tín chủ'` cho 1–2 dòng đầu mỗi Table (không báo ghi chú):** Nếu 1 hoặc 2 dòng đầu của từng bảng thành viên để trống cột quan hệ, ứng dụng tự động gán `Tín chủ` trên giao diện & `.csv` và không báo ghi chú cần kiểm tra, đồng thời dò `Vợ`/`Chồng` trong toàn bảng kể cả khi có `Bố`/`Mẹ` đứng xen trước.
+- **Đọc `Địa chỉ:` & phân nhóm theo từng địa chỉ + Sửa triệt để lỗi UI:** Bổ sung cột `Địa chỉ` trên Tab `1. Xử lý Sớ` và báo cáo `.csv`; tự động phân nhóm tiêu đề theo từng địa chỉ trong file nhiều bảng, đồng thời xóa sạch widget cũ (`QComboBox`) khi chuyển file để không còn lỗi dropdown đè lên dòng tiêu đề `📍 Địa chỉ`.
+- **Làm nổi bật mục đang chọn trong `Danh sách`:** Hiển thị tiền tố `▶ `, viền màu nhấn bên trái, chữ đậm và tự động cuộn để file đang xem luôn nổi bật rõ kể cả khi bảng chính đang được focus.
+- **Rút gọn hiển thị quan hệ (`Em` → `E`, `Con` → `C`, `Cháu` → `C'`) & nhận diện `Dưỡng tử`, `Bác`, `Dì`:** Chuẩn hóa hiển thị `Em` → `E gái`/`E trai`, `Con` → `C gái`/`C trai`, `Cháu` → `C'gái`/`C'trai`; `Dưỡng tử`/`Dưỡng nữ`, `Bác`, `Dì` được nhận diện với độ tin cậy cao (`needs_review = False`).
 - **Xuất Word bôi vàng cả ô `TUỔI` và ô `SAO`:** Khi bật tùy chọn tô màu (được bật mặc định cho cấu hình mới), mọi dòng có sao xấu (`La hầu`, `Thái bạch`, `Kế đô`) hoặc tuổi hạn (`13, 25, 49, 53, 61, 85, 97`) đều được tô nền vàng (`#FFFF00`) cho cả hai ô `TUỔI` và `SAO`, riêng ô `TUỔI` của tuổi hạn giữ thêm gạch chân.
 
 ## [v1.1.2] - 2026-11-29
