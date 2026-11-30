@@ -2,9 +2,11 @@
 
 ## [v1.1.3] - 2026-11-30
 
-### Mở rộng kế thừa `C dâu` / `C rể`, nhận diện `Dưỡng tử`, mặc định `Tín chủ` & bôi vàng cả 2 ô Tuổi/Sao khi xuất Word
+### Mở rộng kế thừa `C dâu` / `C rể`, nhận diện `Dưỡng tử`/`Bác`/`Dì`, rút gọn danh xưng, cột `Địa chỉ`, mặc định `Tín chủ` & bôi vàng cả 2 ô Tuổi/Sao
+- **Đọc `Địa chỉ:` & phân nhóm theo từng địa chỉ:** Bổ sung cột `Địa chỉ` trên Tab `1. Xử lý Sớ` và báo cáo `.csv`; tự động đọc dòng `Địa chỉ:` phía trên từng bảng thành viên và chia nhóm tiêu đề hiển thị riêng theo từng địa chỉ khi file có nhiều địa chỉ (như mẫu `65.1`).
+- **Rút gọn hiển thị quan hệ (`Em` → `E`, `Con` → `C`, `Cháu` → `C'`):** Tự động chuẩn hóa hiển thị `Em` → `E gái`/`E trai`, `Em gái`/`Em trai` → `E gái`/`E trai`, `Con` → `C gái`/`C trai`, `Cháu` → `C'gái`/`C'trai` (cả khi đổi giới tính trực tiếp trên bảng; vẫn giữ nguyên ô gốc trong Word).
+- **Nhận diện `Dưỡng tử` / `Dưỡng nữ`, `Bác`, `Dì` không báo cảnh báo:** Tự động nhận diện đúng giới tính với độ tin cậy cao (`needs_review = False`), không gắn ghi chú cần kiểm tra trên bảng hay file `.csv`.
 - **Kế thừa quan hệ cho cả `C dâu` và `C rể`:** Mở rộng quy tắc lấy phân cấp từ dòng trên áp dụng xuống các dòng để trống cột quan hệ ngay bên dưới cho `C dâu`, `Con dâu`, `Cháu dâu`, `C rể`, `Con rể`, `Cháu rể` (bên cạnh `C trai`/`C’trai`, `C gái`/`C’gái`).
-- **Nhận diện `Dưỡng tử` / `Dưỡng nữ` không báo cảnh báo:** Tự động nhận diện đúng giới tính (`Nam`/`Nữ`) với độ tin cậy cao (`needs_review = False`), không gắn ghi chú cần kiểm tra trên bảng hay file `.csv`.
 - **Mặc định `'Tín chủ'` cho dòng đầu mỗi Table:** Nếu dòng đầu tiên của từng bảng thành viên để trống cột quan hệ, ứng dụng tự động hiển thị và xuất `.csv` là `Tín chủ` (giữ nguyên ô gốc trong Word), đồng thời dò `Vợ`/`Chồng` trong toàn bảng kể cả khi có `Bố`/`Mẹ` đứng xen trước.
 - **Xuất Word bôi vàng cả ô `TUỔI` và ô `SAO`:** Khi bật tùy chọn tô màu (được bật mặc định cho cấu hình mới), mọi dòng có sao xấu (`La hầu`, `Thái bạch`, `Kế đô`) hoặc tuổi hạn (`13, 25, 49, 53, 61, 85, 97`) đều được tô nền vàng (`#FFFF00`) cho cả hai ô `TUỔI` và `SAO`, riêng ô `TUỔI` của tuổi hạn giữ thêm gạch chân.
 
