@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.1.4] - 2026-12-05
+
+### Sửa triệt để cơ chế tự động cập nhật bản Portable & bảo vệ tuyệt đối thư mục `output/`
+- **Cập nhật đầy đủ mọi thư mục/tệp của bản Portable:** Sửa lỗi trình tự đóng ứng dụng trước khi chạy script cập nhật (chỉ khởi chạy script sau khi người dùng bấm OK), sửa cấu hình stdio/môi trường PyInstaller (`--windowed`) khi gọi `powershell.exe`, và đồng bộ đệ quy toàn bộ `TinhTuoiGiaiHan.exe`, `_internal/`, `references/`, `samples/`, `tools/`, `HUONG_DAN.txt`, `check_and_prepare.bat`.
+- **Tuyệt đối không ghi đè `output/` và `config.json`:** Cơ chế cập nhật luôn loại trừ hoàn toàn `output/` và `config.json`, đồng thời tự gỡ thuộc tính `ReadOnly` ở các tệp hệ thống khi thay thế để quá trình nâng cấp diễn ra sạch sẽ và tự mở lại đúng phiên bản mới.
+
 ## [v1.1.3] - 2026-11-30
 
 ### Kế thừa toàn bộ ô trống cột Quan hệ từ dòng trên, cột `Địa chỉ`, sửa lỗi UI gộp dòng/chọn danh sách & bôi vàng cả 2 ô Tuổi/Sao

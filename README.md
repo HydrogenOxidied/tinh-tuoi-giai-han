@@ -6,10 +6,10 @@
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.1.3`)
+## Tải xuống phiên bản mới nhất (`v1.1.4`)
 
 - Tải trực tiếp tại trang phát hành: **https://github.com/HydrogenOxidied/tinh-tuoi-giai-han/releases/latest**
-- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.3-win64-portable.zip` (50.17 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
+- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.4-win64-portable.zip` (50.18 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
 
 ---
 
@@ -24,13 +24,13 @@
 | **Kiểm tra trùng lặp, sai mẫu & lọc định dạng (`v1.1.0` / `v1.1.1` / `v1.1.2`)** | Tab **`4. Kiểm tra & Lọc file`** kiểm tra 3 mức trùng lặp (đường dẫn, SHA-256 nội dung, trùng hộ gia đình), **hỗ trợ chọn nhiều thư mục để kiểm tra cùng lúc**, **cho phép các file đánh số phụ dạng `x.x` (ví dụ `9` và `9.1`, `9.2`) cùng được tính tuổi & sao kể cả khi giống dữ liệu**, kiểm tra cấu trúc cột theo file mẫu `.docx`, lọc riêng tệp sai định dạng (`.doc`, `.pdf`, ...) và truyền nguyên cấu trúc thư mục khi nạp sang Tab `1. Xử lý Sớ`. |
 | **Quản lý bảng tham chiếu** | Tích hợp sẵn bảng tính tuổi 100 năm và bảng tra sao; cho phép cập nhật/xuất file `Bang tinh tuoi to_<Năm>.docx` mới giữ nguyên mẫu gốc. |
 | **Giao diện Tối mặc định (Sáng / Tối) & Icon mới** | Khởi động mặc định ở **Giao diện Tối**, hỗ trợ chuyển nhanh qua lại với **Giao diện Sáng** (đồng bộ cả hộp thoại chọn nhiều thư mục), bổ sung biểu tượng ứng dụng mới cho cửa sổ, thanh tác vụ Windows và tệp `.exe`, tự động lưu cấu hình `config.json` ngay trong thư mục Portable. |
-| **Kiểm tra & cập nhật tự động từ GitHub (`v1.1.2`)** | Tự kiểm tra nền khi mở app (có thể bật/tắt) hoặc bấm nút **`Cập nhật`** trên thanh tiêu đề để xem ghi chú phát hành, tải gói Portable mới, đối chiếu toàn vẹn `SHA256SUMS.txt` và tự cập nhật bản Portable mà vẫn giữ nguyên `config.json` cùng thư mục `output/`. |
+| **Kiểm tra & cập nhật tự động từ GitHub (`v1.1.4`)** | Tự kiểm tra nền khi mở app (có thể bật/tắt) hoặc bấm nút **`Cập nhật`** trên thanh tiêu đề để xem ghi chú phát hành, tải gói Portable mới, đối chiếu toàn vẹn `SHA256SUMS.txt` và đồng bộ đầy đủ các thư mục/tệp hệ thống của bản Portable trong khi **tuyệt đối giữ nguyên `config.json` cùng toàn bộ thư mục `output/`**. |
 
 ---
 
 ## Hướng dẫn sử dụng nhanh (3 bước)
 
-1. **Giải nén** file `TinhTuoiGiaiHan-v1.1.3-win64-portable.zip` ra thư mục bất kỳ (ví dụ `D:\TinhTuoiGiaiHan-Portable` hoặc Desktop).
+1. **Giải nén** file `TinhTuoiGiaiHan-v1.1.4-win64-portable.zip` ra thư mục bất kỳ (ví dụ `D:\TinhTuoiGiaiHan-Portable` hoặc Desktop).
 2. **Chạy ứng dụng:** Nháy đúp `TinhTuoiGiaiHan.exe`.
 3. **Nếu Windows cảnh báo file tải từ Internet hoặc thiếu thư viện C++ Runtime:**
    - Nháy đúp file **`check_and_prepare.bat`** đi kèm trong thư mục để tự động gỡ chặn (`Unblock-File`), kiểm tra/cài đặt Microsoft VC++ Redistributable (x64) nếu thiếu và kiểm tra khởi chạy `--self-test`.
@@ -42,13 +42,13 @@
 Mở PowerShell tại thư mục chứa file `.zip` đã tải và chạy:
 
 ```powershell
-Get-FileHash .\TinhTuoiGiaiHan-v1.1.3-win64-portable.zip -Algorithm SHA256
+Get-FileHash .\TinhTuoiGiaiHan-v1.1.4-win64-portable.zip -Algorithm SHA256
 ```
 
-Đối chiếu kết quả với nội dung tệp `SHA256SUMS.txt` đính kèm trong bản phát hành `v1.1.3`:
+Đối chiếu kết quả với nội dung tệp `SHA256SUMS.txt` đính kèm trong bản phát hành `v1.1.4`:
 
 ```text
-f381d90575d1a584a3b77511372e0f685d09c54688715058c3e0e4b1f9e6239c  TinhTuoiGiaiHan-v1.1.3-win64-portable.zip
+edc54bbd175cfea700e3728b01f5cefbd0b52fe1460e0a463d422210f9fe3b86  TinhTuoiGiaiHan-v1.1.4-win64-portable.zip
 ```
 
 ---
