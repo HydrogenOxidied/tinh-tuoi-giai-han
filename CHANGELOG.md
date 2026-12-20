@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.1.5] - 2026-12-20
+
+### Bổ sung Tab `5. Tra cứu nhanh` (Tuổi & Sao theo năm sinh / giới tính)
+- **Tab mới `5. Tra cứu nhanh`:** Cho phép nhập nhanh **Năm sinh (Dương lịch)** và chọn **Giới tính** (`Nam`/`Nữ`) để tính tức thì **Tuổi mụ**, **Sao chiếu mệnh** và **Tuổi Âm (Can Chi)** theo năm giải hạn và bảng tra sao đang áp dụng.
+- **Tô nền vàng cảnh báo trực quan:** Nếu gặp **sao xấu** (`La hầu`, `Thái bạch`, `Kế đô`, đồng bộ theo bảng tra sao) thì ô Sao tự động hiện **nền vàng**; nếu gặp **tuổi hạn đặc biệt** (`13, 25, 49, 53, 61, 85, 97`) thì ô Tuổi tự động tô **nền vàng + gạch chân**. Hỗ trợ đồng bộ cả giao diện Sáng và Tối.
+
 ## [v1.1.4] - 2026-12-05
 
 ### Sửa triệt để cơ chế tự động cập nhật bản Portable & bảo vệ tuyệt đối thư mục `output/`
