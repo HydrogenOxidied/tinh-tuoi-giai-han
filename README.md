@@ -49,7 +49,7 @@ Get-FileHash .\TinhTuoiGiaiHan-v1.1.5-win64-portable.zip -Algorithm SHA256
 Đối chiếu kết quả với nội dung tệp `SHA256SUMS.txt` đính kèm trong bản phát hành `v1.1.5`:
 
 ```text
-5135e1e982587d2455fcd4fe5c28b7edb0f04c0abf6f0f3cfafb1cd7bf0aad0a  TinhTuoiGiaiHan-v1.1.5-win64-portable.zip
+a5e4726af05d7b37479f59fd4805ee6cc83a33d6aa7e07ecca13a0dfce9bbc95  TinhTuoiGiaiHan-v1.1.5-win64-portable.zip
 ```
 
 ---
