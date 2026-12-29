@@ -1,5 +1,8 @@
 # Changelog
 
+## [v1.1.6] - 2026-12-29
+- Bản thử nghiệm kiểm chứng trình tự động cập nhật nền từ `v1.1.5` (giữ nguyên `config.json` và `output/`).
+
 ## [v1.1.5] - 2026-12-20
 
 ### Bổ sung Tab `5. Tra cứu nhanh` & thay thế nguyên tử `TinhTuoiGiaiHan.exe` khi cập nhật

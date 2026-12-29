@@ -6,10 +6,10 @@
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.1.5`)
+## Tải xuống phiên bản mới nhất (`v1.1.6`)
 
 - Tải trực tiếp tại trang phát hành: **https://github.com/HydrogenOxidied/tinh-tuoi-giai-han/releases/latest**
-- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.5-win64-portable.zip` (50.18 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
+- File cài đặt Portable: `TinhTuoiGiaiHan-v1.1.6-win64-portable.zip` (50.18 MB — chạy trực tiếp, không cần cài Python hay Microsoft Word).
 
 ---
 
@@ -31,7 +31,7 @@
 
 ## Hướng dẫn sử dụng nhanh (3 bước)
 
-1. **Giải nén** file `TinhTuoiGiaiHan-v1.1.5-win64-portable.zip` ra thư mục bất kỳ (ví dụ `D:\TinhTuoiGiaiHan-Portable` hoặc Desktop).
+1. **Giải nén** file `TinhTuoiGiaiHan-v1.1.6-win64-portable.zip` ra thư mục bất kỳ (ví dụ `D:\TinhTuoiGiaiHan-Portable` hoặc Desktop).
 2. **Chạy ứng dụng:** Nháy đúp `TinhTuoiGiaiHan.exe`.
 3. **Nếu Windows cảnh báo file tải từ Internet hoặc thiếu thư viện C++ Runtime:**
    - Nháy đúp file **`check_and_prepare.bat`** đi kèm trong thư mục để tự động gỡ chặn (`Unblock-File`), kiểm tra/cài đặt Microsoft VC++ Redistributable (x64) nếu thiếu và kiểm tra khởi chạy `--self-test`.
@@ -43,13 +43,13 @@
 Mở PowerShell tại thư mục chứa file `.zip` đã tải và chạy:
 
 ```powershell
-Get-FileHash .\TinhTuoiGiaiHan-v1.1.5-win64-portable.zip -Algorithm SHA256
+Get-FileHash .\TinhTuoiGiaiHan-v1.1.6-win64-portable.zip -Algorithm SHA256
 ```
 
-Đối chiếu kết quả với nội dung tệp `SHA256SUMS.txt` đính kèm trong bản phát hành `v1.1.5`:
+Đối chiếu kết quả với nội dung tệp `SHA256SUMS.txt` đính kèm trong bản phát hành `v1.1.6`:
 
 ```text
-9e2c2f87c7f0a68b11fde063414d9e10a6f6cb25b051a7e3da0f3b90ff2c4f64  TinhTuoiGiaiHan-v1.1.5-win64-portable.zip
+b75a5bcb2b7cbf2738eac2404809be1032782d46689ae4520e960b0535d7533a  TinhTuoiGiaiHan-v1.1.6-win64-portable.zip
 ```
 
 ---
