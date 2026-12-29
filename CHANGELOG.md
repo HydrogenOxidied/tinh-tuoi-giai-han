@@ -5,7 +5,7 @@
 ### Bổ sung Tab `5. Tra cứu nhanh` & thay thế nguyên tử `TinhTuoiGiaiHan.exe` khi cập nhật
 - **Tab mới `5. Tra cứu nhanh`:** Cho phép nhập nhanh **Năm sinh (Dương lịch)** và chọn **Giới tính** (`Nam`/`Nữ`) để tính tức thì **Tuổi mụ**, **Sao chiếu mệnh** và **Tuổi Âm (Can Chi)** theo năm giải hạn và bảng tra sao đang áp dụng.
 - **Tô nền vàng cảnh báo trực quan:** Nếu gặp **sao xấu** (`La hầu`, `Thái bạch`, `Kế đô`, đồng bộ theo bảng tra sao) thì ô Sao tự động hiện **nền vàng**; nếu gặp **tuổi hạn đặc biệt** (`13, 25, 49, 53, 61, 85, 97`) thì ô Tuổi tự động tô **nền vàng + gạch chân**. Hỗ trợ đồng bộ cả giao diện Sáng và Tối.
-- **Thay thế nguyên tử `TinhTuoiGiaiHan.exe` trong trình tự cập nhật:** Đổi tên file `.exe` cũ sang `.old_<ticks>` trước khi chép file mới và **đối chiếu SHA-256** ngay sau khi chép (tự hoàn tác nếu lỗi), đảm bảo không bị lỗi khóa `.exe` khi nâng cấp trong khi vẫn bảo toàn tuyệt đối `output/` và `config.json`.
+- **Thay thế nguyên tử `TinhTuoiGiaiHan.exe` & sửa lỗi `DETACHED_PROCESS` trong trình tự cập nhật:** Bỏ cờ `DETACHED_PROCESS` khi gọi `powershell.exe` (nguyên nhân khiến PowerShell thoát sớm `rc=0` trên Windows 11 mà không chạy script cập nhật), đổi tên file `.exe` cũ sang `.old_<ticks>` trước khi chép file mới và **đối chiếu SHA-256** ngay sau khi chép (tự hoàn tác nếu lỗi), bảo toàn tuyệt đối `output/` và `config.json`.
 
 ## [v1.1.4] - 2026-12-05
 
